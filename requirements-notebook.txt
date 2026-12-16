@@ -1,0 +1,8 @@
+# дополнительные зависимости для локального запуска ноутбука; ставятся до requirements.txt,
+# потому что ydata-profiling требует numpy<2.4 и numba<0.63, а ноутбук, как и в Colab,
+# затем возвращает numpy 2.4.6 и numba 0.64.0 (порядок установки описан в README)
+ydata-profiling==4.18.4
+# ydata-profiling импортирует pkg_resources, которого нет в setuptools 81 и новее
+setuptools<81
+ipywidgets==7.7.1
+ipykernel

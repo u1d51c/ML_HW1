@@ -1,0 +1,9 @@
+# зависимости приложения (Streamlit Community Cloud устанавливает их из этого файла);
+# версии совпадают с Google Colab после ячеек установки в ноутбуке: model.pickle,
+# сохраненный в Colab, загружается только той же версией scikit-learn
+streamlit==1.68.0
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+matplotlib==3.10.0
+seaborn==0.13.2
